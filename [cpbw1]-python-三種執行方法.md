@@ -52,7 +52,7 @@
             #[step 4.5] user.name
             Y:\tmp\cpbw1>git config --global user.name "學號"
 
-            #check user email & name Y:\home\.gitconfig open
+            #check user email & name @ Y:\home\.gitconfig open
             [user]
                 email = 學號@gm.nfu.edu.tw
                 name = 學號
