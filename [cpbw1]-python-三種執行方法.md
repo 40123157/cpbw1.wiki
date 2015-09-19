@@ -16,8 +16,8 @@
  * save as: `File >> Rename... >> save as "print1"`
 
 * **SciTE**: run and save to `Y:\tmp\print1.py`
- * run: example program
- * save as: `File >> Save As... >> rename "print1.py"`
+ * save as: example program `File >> Save As... >> rename "print1.py"`
+ * test run
 
 * **cmd.exe**: test run "print1.py"
 
