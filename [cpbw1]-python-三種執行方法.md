@@ -15,7 +15,7 @@
  * run: example program
  * save as: `File >> Rename... >> save as "print1"`
 
-* **SciTE**: run and save to `Y:\tmp\print1.py`
+* **SciTE**: save to `Y:\tmp\print1.py` and test run
  * save as: example program `File >> Save As... >> rename "print1.py"`
  * test run
 
